@@ -52,7 +52,7 @@ Tests never touch the network: Stripe and Resend are injected fakes (`lib/test/h
 
 ## Contributing
 
-- Cut a branch from `develop` named `web-NN/short-name`, prefix commit messages with the ticket (`WEB-NN: ...`), and merge through a merge request into `develop`.
+- Cut a branch from `develop` named `AH-NN/short-name`, prefix commit messages with the ticket (`AH-NN: ...`), and merge through a merge request into `develop`.
 - A pre-commit hook runs `yarn lint` and `yarn format` on staged `.ts`/`.tsx` files, and `yarn format` rewrites the whole repo. A pre-push hook runs `yarn typecheck`. Keep markdown changes in their own commit so the hook does not reformat unrelated files into them.
 - Each release adds an entry to [ReleaseNotes.md](ReleaseNotes.md) and bumps `version` in `package.json`.
 

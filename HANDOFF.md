@@ -2,7 +2,7 @@
 
 Written 2026-11-12, to keep context that until now lived only in a coding assistant's per-machine memory and in session history. Both disappear with the machine they were built on. [`README.md`](README.md) covers setup, deployment and infrastructure, and [`CLAUDE.md`](CLAUDE.md) covers architecture and conventions. This file holds only what neither of them carries: why things are the way they are, and what is still owed.
 
-The written record of the consolidation lives in Confluence — [page 98311](https://amplifyhope.atlassian.net/wiki/spaces/Technology/pages/98311) "Website Tech Stack Consolidation", with children 20414465 (the Amplify hosting design) and 22446082 — and in Jira project WEB. `docs/consolidation-plan.md` was deliberately removed from this repo on 2026-10-30; Confluence is the single copy.
+The written record of the consolidation lives in Confluence — [page 98311](https://amplifyhope.atlassian.net/wiki/spaces/Technology/pages/98311) "Website Tech Stack Consolidation", with children 20414465 (the Amplify hosting design) and 22446082 — and in the Jira space Amplify Hope (key AH, which was WEB until 2026-12-05). `docs/consolidation-plan.md` was deliberately removed from this repo on 2026-10-30; Confluence is the single copy.
 
 ## Where the work stands
 
