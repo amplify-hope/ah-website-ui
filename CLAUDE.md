@@ -83,7 +83,7 @@ cp .env.example .env.local  # fill values from a teammate
 
 - Exported types live in `lib/types.ts`; avoid `unknown` and `any` (use `JsonValue`, SDK types)
 - Keep markdown changes in their own commit: the pre-commit hook reformats every file when `.ts` files are staged
-- Branches are `web-NN/short-name`, cut from `develop`; commits are prefixed `WEB-NN:`; work merges into `develop` by MR
+- Branches are `AH-NN/short-name`, cut from `develop`; commits are prefixed `AH-NN:`; work merges into `develop` by MR. The Jira key was `WEB` before 2026-12-05, so older tickets and commits say `WEB-NN`
 - A release adds an entry to `ReleaseNotes.md` and bumps `version` in `package.json`
 
 ### Styling
